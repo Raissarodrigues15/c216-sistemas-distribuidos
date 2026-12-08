@@ -144,3 +144,6 @@ O GitHub Actions executa verificações de lint, formatação, testes do backend
 
 **Vídeo de demonstração:** adicionar o link após a gravação.
 
+=======
+# C216 - Sistemas Distribuídos
+
