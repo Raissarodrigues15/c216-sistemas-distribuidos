@@ -25,6 +25,9 @@ jobs:
       - name: Instalar dependências
         run: poetry install
 
+      - name: Instalar ferramentas de desenvolvimento
+        run: poetry run python -m pip install "pytest>=9.2.0,<10.0.0" "httpx>=0.28.1,<0.29.0" "ruff>=0.17.5,<0.18.0"
+
       - name: Verificar lint
         run: poetry run ruff check .
 
